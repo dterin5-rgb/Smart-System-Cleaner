@@ -1,4 +1,4 @@
-![GitHub all releases]![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/%20dwin5-rgb/Smart-System-Cleaner/total)
+![GitHub all releases]![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/dterin5-rgb/Smart-System-Cleaner/total)
 
 
 
