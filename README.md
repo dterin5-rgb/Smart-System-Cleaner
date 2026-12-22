@@ -1,4 +1,8 @@
-﻿# Smart System Cleaner (SAFE v10.1)
+![GitHub all releases]![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/%20dwin5-rgb/Smart-System-Cleaner/total)
+
+
+
+ # Smart System Cleaner (SAFE v10.1)
 
 A lightweight, transparent, and portable GUI utility for safely cleaning Windows 10 and Windows 11. No installation required, no background services, and no hidden system modifications.
 
